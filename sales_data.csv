@@ -1,0 +1,151 @@
+Order_ID,Date,Product,Region,Qty,Unit_Price,Unit_Cost,Sales_Rep
+ORD-1021,2025-01-01,Stainless Tube Round,West,19,147.06,84.89,Jake Morris
+ORD-1034,2025-01-08,Stainless Steel Pipe 316,South,57,122.74,72.73,Sandra Lee
+ORD-1104,2025-01-08,Steel Angle Bar,East,11,46.49,28.33,Jake Morris
+ORD-1141,2025-01-15,Stainless Steel Sheet 304,East,42,85.32,51.78,Jake Morris
+ORD-1055,2025-01-20,Stainless Fitting 316,South,63,175.43,110.08,Sandra Lee
+ORD-1052,2025-01-21,Stainless Tube Round,South,18,135.41,83.3,Sandra Lee
+ORD-1016,2025-01-25,Stainless Steel Pipe 316,South,59,124.74,73.49,Sandra Lee
+ORD-1048,2025-01-27,Stainless Steel Pipe 316,West,10,114.06,75.2,Tom Chen
+ORD-1037,2025-01-30,Stainless Steel Sheet 304,East,11,88.2,52.01,Jake Morris
+ORD-1039,2025-02-04,Stainless Coil 2B,West,77,207.26,130.74,Jake Morris
+ORD-1044,2025-02-05,Stainless Coil 2B,East,25,213.3,130.34,Tom Chen
+ORD-1075,2025-02-09,Steel Plate 6mm,South,47,94.81,58.14,Tom Chen
+ORD-1121,2025-02-16,Stainless Fitting 316,East,47,174.68,105.44,Maria Reyes
+ORD-1043,2025-02-21,Stainless Steel Pipe 316,Midwest,69,118.77,75.92,Sandra Lee
+ORD-1090,2025-02-22,Steel Plate 6mm,Midwest,77,101.4,57.47,Jake Morris
+ORD-1071,2025-02-24,Steel Flat Bar,South,71,56.08,34.12,Sandra Lee
+ORD-1050,2025-02-27,Stainless Steel Pipe 316,South,9,129.02,74.37,David Kim
+ORD-1018,2025-02-28,Steel Plate 6mm,East,42,96.45,57.84,Jake Morris
+ORD-1128,2025-02-28,Stainless Fitting 316,North,68,190.73,106.65,Sandra Lee
+ORD-1046,2025-03-01,Stainless Steel Pipe 316,Midwest,39,119.07,72.72,Sandra Lee
+ORD-1026,2025-03-03,Stainless Coil 2B,South,48,200.16,130.42,Jake Morris
+ORD-1072,2025-03-04,Stainless Fitting 316,South,72,192.18,108.62,Maria Reyes
+ORD-1105,2025-03-06,Stainless Fitting 316,North,78,173.71,107.86,Jake Morris
+ORD-1081,2025-03-07,Stainless Steel Sheet 304,West,77,89.2,50.7,David Kim
+ORD-1029,2025-03-09,Stainless Fitting 316,South,57,171.25,105.39,Maria Reyes
+ORD-1076,2025-03-12,Steel Angle Bar,South,24,47.52,27.27,Maria Reyes
+ORD-1014,2025-03-15,Steel Plate 6mm,South,76,97.93,58.86,Sandra Lee
+ORD-1137,2025-03-15,Steel Flat Bar,South,65,58.7,33.52,Jake Morris
+ORD-1051,2025-03-17,Steel Flat Bar,South,44,55.26,34.88,Jake Morris
+ORD-1086,2025-03-20,Stainless Coil 2B,South,19,217.27,127.8,Maria Reyes
+ORD-1112,2025-03-22,Stainless Steel Sheet 304,West,65,84.46,51.16,Maria Reyes
+ORD-1122,2025-03-24,Stainless Tube Round,West,41,141.67,82.5,Maria Reyes
+ORD-1024,2025-03-26,Steel Plate 6mm,Midwest,59,103.99,59.49,David Kim
+ORD-1067,2025-03-28,Stainless Steel Pipe 316,East,47,115.68,76.01,David Kim
+ORD-1032,2025-04-09,Stainless Coil 2B,Midwest,22,212.79,128.27,Maria Reyes
+ORD-1020,2025-04-12,Steel Angle Bar,East,74,49.19,28.71,Sandra Lee
+ORD-1041,2025-04-15,Stainless Tube Round,South,55,130.9,83.72,Tom Chen
+ORD-1111,2025-04-17,Stainless Coil 2B,East,25,207.06,130.41,Jake Morris
+ORD-1096,2025-04-19,Stainless Tube Round,East,40,146.08,84.0,Tom Chen
+ORD-1099,2025-04-24,Steel Flat Bar,South,79,55.29,34.11,Tom Chen
+ORD-1085,2025-04-25,Stainless Steel Pipe 316,North,36,117.59,71.87,Jake Morris
+ORD-1056,2025-04-27,Stainless Coil 2B,North,56,209.84,132.84,Sandra Lee
+ORD-1140,2025-04-27,Stainless Steel Pipe 316,West,17,121.99,74.86,Jake Morris
+ORD-1012,2025-04-28,Stainless Steel Sheet 304,East,39,81.59,53.29,Maria Reyes
+ORD-1068,2025-05-01,Steel Plate 6mm,South,23,90.6,57.11,Sandra Lee
+ORD-1127,2025-05-03,Steel Angle Bar,East,6,46.48,27.32,David Kim
+ORD-1142,2025-05-06,Steel Flat Bar,Midwest,26,53.69,34.22,Sandra Lee
+ORD-1033,2025-05-08,Stainless Steel Pipe 316,West,17,114.91,76.22,David Kim
+ORD-1101,2025-05-09,Stainless Coil 2B,North,45,203.27,130.28,Sandra Lee
+ORD-1084,2025-05-10,Stainless Steel Pipe 316,West,74,114.94,76.01,Jake Morris
+ORD-1060,2025-05-11,Stainless Steel Sheet 304,West,71,92.55,52.12,Jake Morris
+ORD-1074,2025-05-13,Stainless Coil 2B,East,67,219.24,128.24,David Kim
+ORD-1058,2025-05-14,Steel Angle Bar,Midwest,9,43.48,27.89,Tom Chen
+ORD-1019,2025-05-15,Steel Angle Bar,Midwest,43,48.43,28.01,Jake Morris
+ORD-1006,2025-05-16,Stainless Steel Sheet 304,West,20,93.16,51.62,David Kim
+ORD-1115,2025-05-17,Steel Angle Bar,North,26,48.1,28.16,Jake Morris
+ORD-1117,2025-05-20,Stainless Fitting 316,West,10,189.6,109.52,Jake Morris
+ORD-1097,2025-05-22,Stainless Steel Sheet 304,Midwest,15,83.83,51.71,Sandra Lee
+ORD-1004,2025-05-23,Stainless Steel Sheet 304,South,48,84.29,51.11,Maria Reyes
+ORD-1057,2025-05-23,Stainless Tube Round,Midwest,73,134.96,80.65,Maria Reyes
+ORD-1126,2025-05-28,Stainless Fitting 316,West,8,191.8,108.71,Jake Morris
+ORD-1045,2025-06-04,Stainless Steel Sheet 304,Midwest,18,92.72,50.86,Tom Chen
+ORD-1146,2025-06-04,Stainless Coil 2B,West,18,206.97,130.56,Maria Reyes
+ORD-1065,2025-06-05,Steel Plate 6mm,South,79,98.89,57.38,Maria Reyes
+ORD-1108,2025-06-05,Stainless Steel Pipe 316,South,76,127.76,74.47,Jake Morris
+ORD-1022,2025-06-07,Stainless Coil 2B,North,77,229.33,126.77,Sandra Lee
+ORD-1088,2025-06-09,Stainless Steel Pipe 316,Midwest,44,124.36,75.81,Jake Morris
+ORD-1059,2025-06-10,Steel Flat Bar,Midwest,19,55.43,34.16,David Kim
+ORD-1028,2025-06-19,Stainless Steel Pipe 316,Midwest,40,126.04,72.73,Sandra Lee
+ORD-1136,2025-06-19,Stainless Steel Pipe 316,West,72,130.39,71.85,Jake Morris
+ORD-1054,2025-06-20,Steel Flat Bar,South,25,58.75,33.2,Tom Chen
+ORD-1005,2025-06-22,Stainless Steel Pipe 316,North,17,120.46,73.31,Maria Reyes
+ORD-1106,2025-06-24,Steel Angle Bar,North,66,43.52,27.27,Tom Chen
+ORD-1047,2025-06-25,Stainless Coil 2B,East,67,207.41,133.18,David Kim
+ORD-1100,2025-06-26,Steel Flat Bar,Midwest,50,58.05,33.53,Tom Chen
+ORD-1149,2025-06-30,Stainless Coil 2B,South,37,220.85,131.72,David Kim
+ORD-1089,2025-07-12,Steel Flat Bar,South,80,57.95,34.26,Jake Morris
+ORD-1011,2025-07-14,Steel Plate 6mm,Midwest,46,102.26,58.96,Sandra Lee
+ORD-1135,2025-07-15,Steel Flat Bar,South,9,53.29,34.95,Maria Reyes
+ORD-1143,2025-07-15,Stainless Coil 2B,West,23,206.81,131.08,David Kim
+ORD-1130,2025-07-16,Stainless Coil 2B,Midwest,22,226.72,128.25,David Kim
+ORD-1134,2025-07-16,Stainless Coil 2B,West,45,222.96,131.6,Jake Morris
+ORD-1078,2025-07-19,Stainless Steel Sheet 304,Midwest,66,80.83,51.54,Maria Reyes
+ORD-1079,2025-07-19,Steel Flat Bar,Midwest,33,56.28,33.54,David Kim
+ORD-1035,2025-07-25,Stainless Steel Sheet 304,South,5,93.31,51.27,Maria Reyes
+ORD-1063,2025-07-26,Steel Plate 6mm,Midwest,29,96.24,59.53,Sandra Lee
+ORD-1124,2025-07-26,Stainless Steel Sheet 304,Midwest,57,81.44,52.06,Maria Reyes
+ORD-1053,2025-07-28,Steel Angle Bar,South,27,48.7,27.2,Sandra Lee
+ORD-1077,2025-07-28,Stainless Tube Round,Midwest,58,129.51,84.66,Maria Reyes
+ORD-1131,2025-08-01,Stainless Tube Round,Midwest,5,133.98,82.0,Tom Chen
+ORD-1015,2025-08-08,Steel Flat Bar,East,22,56.45,33.17,Sandra Lee
+ORD-1082,2025-08-08,Steel Angle Bar,West,11,44.51,27.71,Sandra Lee
+ORD-1091,2025-08-08,Stainless Tube Round,North,48,128.51,82.6,David Kim
+ORD-1030,2025-08-09,Stainless Tube Round,West,64,145.74,80.78,Maria Reyes
+ORD-1066,2025-08-15,Stainless Fitting 316,South,65,187.09,110.98,David Kim
+ORD-1073,2025-08-15,Steel Flat Bar,Midwest,25,58.39,33.95,Maria Reyes
+ORD-1145,2025-08-15,Stainless Tube Round,Midwest,59,142.23,82.79,Tom Chen
+ORD-1009,2025-08-21,Stainless Tube Round,South,50,132.49,81.84,Tom Chen
+ORD-1036,2025-08-21,Steel Plate 6mm,West,67,92.46,57.29,David Kim
+ORD-1083,2025-08-21,Stainless Tube Round,East,40,143.48,84.65,Maria Reyes
+ORD-1042,2025-08-23,Stainless Tube Round,North,63,140.83,83.31,Jake Morris
+ORD-1144,2025-08-24,Steel Plate 6mm,North,41,99.91,56.81,Maria Reyes
+ORD-1095,2025-08-26,Steel Flat Bar,East,68,59.27,33.35,Jake Morris
+ORD-1069,2025-09-01,Stainless Steel Pipe 316,West,78,117.5,74.87,Maria Reyes
+ORD-1023,2025-09-06,Stainless Steel Pipe 316,Midwest,21,125.88,75.98,Sandra Lee
+ORD-1080,2025-09-06,Stainless Steel Sheet 304,West,56,89.98,53.06,Tom Chen
+ORD-1139,2025-09-07,Stainless Steel Sheet 304,Midwest,35,88.8,53.31,Jake Morris
+ORD-1092,2025-09-08,Stainless Steel Pipe 316,West,63,126.73,73.71,Tom Chen
+ORD-1107,2025-09-09,Stainless Steel Pipe 316,Midwest,24,116.69,74.28,Jake Morris
+ORD-1070,2025-09-11,Steel Flat Bar,South,5,59.61,34.74,Sandra Lee
+ORD-1003,2025-09-16,Stainless Steel Sheet 304,Midwest,74,86.1,51.84,Sandra Lee
+ORD-1120,2025-09-23,Stainless Fitting 316,East,79,177.69,110.04,Sandra Lee
+ORD-1093,2025-09-25,Steel Plate 6mm,Midwest,66,96.87,59.13,David Kim
+ORD-1103,2025-09-26,Steel Plate 6mm,North,42,93.49,56.88,Sandra Lee
+ORD-1038,2025-09-29,Steel Angle Bar,North,15,48.5,27.28,David Kim
+ORD-1133,2025-10-06,Steel Flat Bar,West,29,60.34,33.47,Tom Chen
+ORD-1123,2025-10-09,Stainless Steel Sheet 304,West,45,83.97,50.8,Jake Morris
+ORD-1007,2025-10-10,Steel Plate 6mm,Midwest,78,92.99,56.5,Tom Chen
+ORD-1098,2025-10-12,Stainless Coil 2B,West,62,224.48,126.83,Maria Reyes
+ORD-1013,2025-10-18,Stainless Tube Round,South,55,146.16,83.71,Maria Reyes
+ORD-1116,2025-10-19,Steel Plate 6mm,West,64,100.06,58.7,Jake Morris
+ORD-1119,2025-10-22,Stainless Steel Sheet 304,East,10,90.48,50.99,David Kim
+ORD-1147,2025-10-22,Steel Plate 6mm,East,55,94.16,58.23,Jake Morris
+ORD-1132,2025-10-28,Stainless Fitting 316,South,73,178.96,106.91,Maria Reyes
+ORD-1027,2025-10-29,Stainless Coil 2B,North,12,206.71,133.16,Jake Morris
+ORD-1110,2025-10-29,Steel Flat Bar,East,12,57.28,34.49,David Kim
+ORD-1094,2025-10-31,Steel Plate 6mm,East,16,94.22,57.83,Sandra Lee
+ORD-1017,2025-11-02,Stainless Fitting 316,Midwest,75,188.85,104.83,Tom Chen
+ORD-1118,2025-11-06,Steel Plate 6mm,North,34,103.96,59.17,Jake Morris
+ORD-1109,2025-11-13,Stainless Coil 2B,Midwest,62,228.12,128.42,Maria Reyes
+ORD-1040,2025-11-14,Stainless Steel Pipe 316,West,77,123.41,75.93,David Kim
+ORD-1125,2025-11-15,Stainless Fitting 316,West,31,173.26,105.61,Jake Morris
+ORD-1062,2025-11-16,Stainless Tube Round,North,69,134.51,82.54,Tom Chen
+ORD-1138,2025-11-16,Steel Flat Bar,North,73,55.39,33.63,Tom Chen
+ORD-1114,2025-11-17,Stainless Coil 2B,West,74,206.58,127.26,Jake Morris
+ORD-1049,2025-11-23,Steel Plate 6mm,South,75,100.31,58.21,Maria Reyes
+ORD-1001,2025-11-24,Stainless Steel Pipe 316,North,36,118.02,75.05,Tom Chen
+ORD-1031,2025-12-01,Stainless Steel Pipe 316,North,48,128.41,72.27,Maria Reyes
+ORD-1150,2025-12-04,Steel Angle Bar,North,44,48.07,27.22,Jake Morris
+ORD-1008,2025-12-05,Stainless Coil 2B,East,34,226.79,129.06,Jake Morris
+ORD-1061,2025-12-10,Stainless Coil 2B,East,13,229.39,133.28,Maria Reyes
+ORD-1002,2025-12-13,Stainless Steel Pipe 316,Midwest,9,114.54,72.75,Maria Reyes
+ORD-1064,2025-12-13,Steel Angle Bar,Midwest,43,45.49,28.56,David Kim
+ORD-1010,2025-12-16,Stainless Steel Pipe 316,Midwest,73,127.12,72.51,Sandra Lee
+ORD-1148,2025-12-18,Stainless Steel Sheet 304,Midwest,41,90.64,51.16,Maria Reyes
+ORD-1025,2025-12-20,Stainless Coil 2B,East,52,213.3,130.14,Maria Reyes
+ORD-1102,2025-12-20,Steel Angle Bar,South,66,44.62,28.15,Sandra Lee
+ORD-1087,2025-12-25,Steel Plate 6mm,East,19,101.33,56.83,Sandra Lee
+ORD-1113,2025-12-28,Steel Plate 6mm,West,34,103.42,59.0,Jake Morris
+ORD-1129,2025-12-28,Steel Plate 6mm,West,65,93.72,58.18,Maria Reyes
